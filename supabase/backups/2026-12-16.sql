@@ -1,5 +1,5 @@
 -- Respaldo del contenido del colegio Jose Celestino Mutis
--- Generado: 2026-12-16T00:47:36Z
+-- Generado: 2026-12-16T15:40:21Z
 -- Restaurar pegando el bloque de la tabla afectada en el SQL Editor de Supabase.
 -- NO incluye los archivos de Storage ni las cuentas de administracion.
 
